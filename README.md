@@ -1,6 +1,6 @@
-# Jules Carter — Portfolio
+# Joseph Francis — Portfolio
 
-A cinematic, single-page portfolio concept built with Vite and vanilla JavaScript. The project is intentionally lightweight: custom CSS artwork, scroll-led reveals, a progress indicator, and an accessible overlay menu.
+A cinematic, single-page portfolio for Joseph Francis, a frontend web developer based in Abuja, Nigeria. The site uses custom CSS artwork, scroll-led reveals, a progress indicator, and an accessible overlay menu. Featured work is labeled as concept work.
 
 ## Run locally
 
@@ -11,6 +11,6 @@ npm run dev
 
 Create a production build with `npm run build`.
 
-## Personalize
+## Personalize further
 
-The name, project descriptions, links, location, and email in `index.html` are sample content. Update them before publishing.
+Update the concept projects, contact information, location, and frontend toolkit in `index.html` as needed.

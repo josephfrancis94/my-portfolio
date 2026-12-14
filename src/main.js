@@ -69,7 +69,7 @@ if (!reducedMotion && window.matchMedia("(pointer: fine)").matches) {
 const clock = document.querySelector(".local-time");
 const updateClock = () => {
   clock.textContent = `— ${new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
+    timeZone: "Africa/Lagos",
     hour: "2-digit",
     minute: "2-digit",
     second: "2-digit",
@@ -78,3 +78,5 @@ const updateClock = () => {
 };
 updateClock();
 window.setInterval(updateClock, 1000);
+
+document.querySelector("#copyright-year").textContent = new Date().getFullYear();
